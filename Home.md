@@ -4,7 +4,7 @@
 _static string_ **TempFolder** - Folder to copy photos.sqlite temporarily
 _<br />static List\<iDevice>_ **GetDevices**() - Search for connected iOS devices
 ## iDevice  
-**iDevice**(_string_ udid) - Creates an iDevice instance (usually done by iOSLib.GetDevices())
+**iDevice**(_string_ udid) - Creates an iDevice instance (usually done by _iOSLib.**GetDevices**()_)
 
 _string_ **Udid** - Unique identifier of the iDevice  
 _Photos_ **Photos** - Photos object, made by GetPhotos()  
