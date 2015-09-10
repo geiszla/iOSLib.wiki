@@ -4,39 +4,18 @@
 * GetDevices  
 
 **iDevice** 
-* **Constructor**
-* **Variables**
-  * Udid
-  * Photos
-* **Functions**
-  * Connect
-  * Disconnect
-  * GetPhotos 
+* Constructor
+* Variables
+* Functions
  
 **Photos** 
-* **Constructor**
-* **Variables**
-  * Count
-  * PhotoList
-* **Functions**
-  * RefreshDatabase
-  * Exists
-  * SavePhotos
-  * RemovePhotos
-  * Restore
-  * CustomDatabaseSearch
+* Constructor
+* Variables
+* Functions
 
 **Photos** 
-* **Constructor**
-* **Variables**
-  * Count
-  * PhotoList
-* **Functions**
-  * RefreshDatabase
-  * Exists
-  * SavePhotos
-  * RemovePhotos
-  * Restore
-  * CustomDatabaseSearch
+* Constructor
+* Variables
+* Functions
   
 **Album**
