@@ -1,8 +1,5 @@
 [**Home**](https://github.com/geiszla/iOSLib/wiki)  
 **iOSLib**  
-* TempFolder
-* GetDevices  
-
 **iDevice** 
 * Constructor
 * Variables
