@@ -1,32 +1,43 @@
 # iOSLib Documentation (under construction)
+
 ## iOSLib
-static string TempFolder
-<br />static List\<iDevice> GetDevices()
+_static string_ **TempFolder** - Folder to copy photos.sqlite temporarily
+_<br />static List\<iDevice>_ **GetDevices**() - Search for connected iOS devices
 ## iDevice  
-**Constructor**  
-iDevice(string udid)  
+**iDevice**(_string_ udid) - Creates an iDevice instance  
 
-**Variables**  
-string Udid  
-Photos Photos  
+_string_ **Udid** - Unique identifier of the iDevice  
+_Photos_ **Photos** - Photos object, made by GetPhotos()  
 
-**Functions**  
-void Connect()  
-void Disconnect()  
-void GetPhotos()
+_void_ **Connect**() - Connect to the device  
+_void_ **Disconnect**() - Disconnect from the device  
+_void_ **GetPhotos**() - Get photos from the device
 
 ## Photos
-**Constructor**  
-Photos(iDevice currDevice)  
+_long_ **Count** - Number of photos in the photo list  
+_List\<Photo>_ **PhotoList** - List of photos  
 
-**Variables**  
-long Count  
-List\<Photo> PhotoList  
+_void_ **RefreshDatabase**() - Refreshes photo database  
+_bool_ **Exists**(_Photo_ photo) - Checks for Photo object in the photo list  
+_void_ **SavePhotos**(_List<Photo>_ photoList, _string_ savePath) - Save multiple photos to disk  
+_void_ **RemovePhotos**(_List<Photo>_ photoList) - Remove multiple photos from the device (permanent) 
+_string_ **CustomDatabaseSearch**(_string_ tableName, _string_ columnName, _string_ primaryKeyName, _string_ primaryKeyValue) - Searches photo database for attribute
 
-**Functions**  
-void RefreshDatabase()  
-bool Exists(Photo photo)  
-void SavePhotos(List<Photo> photoList, string savePath)  
-void RemovePhotos(List<Photo> photoList)  
-void Restore(string path)  
-string CustomDatabaseSearch(string tableName, string columnName, string primaryKeyName, string primaryKeyValue)
+## Photo
+_int_ **Id** - Primary key of photo from Photos.sqlite  
+_string_ **Name** - Name of photo (E.g. IMG_1254)  
+_string_ **Extension** - Extension of photo (E.g. JPG)  
+_string_ **MediaType** - "Photo" or "Video"  
+_string_ **FileType** - File type (E.g. public.jpeg)  
+
+_iDevice_ **Device** - Parent device of Photo object  
+_string_ **Path** - Path of the photo on the device  
+_int_ **Size** - Size of the photo in bytes  
+
+_DateTime_ **CreationTime** - Creation time 
+_DateTime_ **ModificationTime** - Modification time
+_List\<Album>_ **AlbumList** - List of albums the photo is in  
+
+_void_ **Save**(_string_ savePath) - Save photo to the disk
+_void_ **Remove**() - Remove photo from the device (permanent)
+_string_ **GetProperty**(_string_ propertyName) - Get a property of the photo
