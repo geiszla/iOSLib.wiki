@@ -41,3 +41,7 @@ _List\<Album>_ **AlbumList** - List of albums the photo is in
 _void_ **Save**(_string_ savePath) - Save photo to the disk  
 _void_ **Remove**() - Remove photo from the device (permanent)  
 _string_ **GetProperty**(_string_ propertyName) - Get a property of the photo
+
+## Album
+_int_ **Id** - Primary key of album from Photos.sqlite  
+_string_ **Name** - Name of album (E.g. Instagram)
