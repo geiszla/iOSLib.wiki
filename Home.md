@@ -34,10 +34,10 @@ _iDevice_ **Device** - Parent device of Photo object
 _string_ **Path** - Path of the photo on the device  
 _int_ **Size** - Size of the photo in bytes  
 
-_DateTime_ **CreationTime** - Creation time 
-_DateTime_ **ModificationTime** - Modification time
+_DateTime_ **CreationTime** - Creation time   
+_DateTime_ **ModificationTime** - Modification time  
 _List\<Album>_ **AlbumList** - List of albums the photo is in  
 
-_void_ **Save**(_string_ savePath) - Save photo to the disk
-_void_ **Remove**() - Remove photo from the device (permanent)
+_void_ **Save**(_string_ savePath) - Save photo to the disk  
+_void_ **Remove**() - Remove photo from the device (permanent)  
 _string_ **GetProperty**(_string_ propertyName) - Get a property of the photo
