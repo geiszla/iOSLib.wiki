@@ -14,8 +14,8 @@
 * Functions
 
 **Photos** 
-* Constructor
 * Variables
 * Functions
   
-**Album**
+**Photos** 
+* Variables
