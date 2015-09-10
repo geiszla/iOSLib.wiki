@@ -1,4 +1,4 @@
-# iOSLib Documentation (under construction)
+# iOSLib Documentation
 
 ## iOSLib
 _static string_ **TempFolder** - Folder to copy photos.sqlite temporarily
