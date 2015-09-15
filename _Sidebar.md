@@ -5,14 +5,14 @@
 * Variables
 * Functions
  
-**Photos** 
+[**Photos**](https://github.com/geiszla/iOSLib/wiki/Photos) 
 * Constructor
 * Variables
 * Functions
 
-**Photos** 
+**Photo** 
 * Variables
 * Functions
   
-**Photos** 
+**Album** 
 * Variables
