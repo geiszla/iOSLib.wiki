@@ -15,7 +15,7 @@ _List\<Album>_ **AlbumList** - List of albums the photo is in
 ***
 
 ## Functions
-_void_ **Save**(_string_ savePath) - Saves the photo from device to the computer to a specific path along with its basic properties in an xml.  
+_void_ **Save**(_string_ savePath) - Saves the photo from device to the computer to the specified path along with its basic properties in an xml.  
 
 Example:  
 ```c#   
