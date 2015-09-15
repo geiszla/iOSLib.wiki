@@ -15,4 +15,8 @@ Example:
 using System.Collections.Generic;
 
 List<iDevice> devices = iOSLib.GetDevices();
+foreach (iDevice device in devices)
+{
+    Console.WriteLine("Found device: " + device.Udid);
+}
 ```
