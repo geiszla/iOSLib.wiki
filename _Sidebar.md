@@ -10,7 +10,7 @@
 * Variables
 * Functions
 
-**Photo** 
+[**Photo**](https://github.com/geiszla/iOSLib/wiki/Photo) 
 * Variables
 * Functions
   
