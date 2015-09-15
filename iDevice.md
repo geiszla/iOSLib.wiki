@@ -14,7 +14,8 @@ _Photos_ **Photos** - All the photo related variables and functions are located 
 ***
 
 ##Functions
-_void_ **Connect**() - Connects to the device using idevice_new function. Needs to be disconnected with Disconnect() after use.
+_void_ **Connect**() - Connects to the device using idevice_new function. Needs to be disconnected with Disconnect() after use.    
+_void_ **Disconnect**() - Disconnects device and frees all the unnecessary variables. Recommended to use to avoid memory leakage.
 
 Example:  
 ```c#
@@ -22,5 +23,14 @@ using System.Collections.Generic;
 
 List<iDevice> devices = iOSLib.GetDevices();            
 devices[0].Connect();
+// Working with the device
+devices[0].Disconnect();
+```
+
+_void_ **GetPhotos**() - Copies Photos.sqlite file from /var/mobile/Media/PhotoData folder from the device to [iOSLib.TempFolder](https://github.com/geiszla/iOSLib/wiki/iOSLib) and reads the photos from it creating [iDevice.Photos](https://github.com/geiszla/iOSLib/wiki/Photos) object on the current iDevice.
+
+Example:  
+```c#         
+devices[0].GetPhotos();
 ```
 ***
