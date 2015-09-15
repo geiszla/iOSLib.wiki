@@ -35,7 +35,7 @@ bool photoExists = devices[0].Photos.Exists(devices[0].Photos.PhotoList[0]);
 ``` 
 <br />
 
-_void_ **SavePhotos**(_List\<Photo>_ photoList, _string_ savePath) - Saves multiple photos or videos from device to a specific folder along with their basic properties in an xml (can save photos from multiple devices at once).
+_void_ **SavePhotos**(_List\<Photo>_ photoList, _string_ savePath) - Saves multiple photos or videos from device to the specified folder along with their basic properties in an xml (can save photos from multiple devices at once).
 
 Example:  
 ```c#         
