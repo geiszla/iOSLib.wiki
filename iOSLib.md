@@ -10,6 +10,7 @@ iOSLib.TempFolder = appDataPath + @"\MyAppTemp";
 ```
 
 ***
+<br />
 _static List\<iDevice>_ **GetDevices**() - Searches for iDevices using idevice_get_device_list function and returns them in a List<iDevice> object.    
 
 Example:  
