@@ -21,6 +21,7 @@ _string_ **CustomDatabaseSearch**(_string_ tableName, _string_ columnName, _stri
 Examples:  
 ```c#         
 using System.Collections.Generic;
+using System.Linq;
 
 List<iDevice> devices = iOSLib.GetDevices();            
 devices[0].Connect();
