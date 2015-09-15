@@ -12,9 +12,9 @@ _void_ **RefreshDatabase**() - Copies Photos.sqlite from the device to [iOSLib.T
   
 _bool_ **Exists**(_Photo_ photo) - Checks if Photo object exists in the photo list (can check either a photo from a device or a user made photo object from the computer).    
 
-_void_ **SavePhotos**(_List_ photoList, _string_ savePath) - Saves multiple photos or videos from the device to a specific folder along with their basic properties in an xml (can save photos from multiple devices at once).   
+_void_ **SavePhotos**(_List\<Photo>_ photoList, _string_ savePath) - Saves multiple photos or videos from the device to a specific folder along with their basic properties in an xml (can save photos from multiple devices at once).   
  
-_void_ **RemovePhotos**(_List_ photoList) - Removes multiple photos or videos from a device (can remove photos from photolist with photos from multiple devices, restart Photos.app to see changes).  
+_void_ **RemovePhotos**(_List\<Photo>_ photoList) - Removes multiple photos or videos from a device (can remove photos from photolist with photos from multiple devices, restart Photos.app to see changes).  
    
 _string_ **CustomDatabaseSearch**(_string_ tableName, _string_ columnName, _string_ primaryKeyName, _string_ primaryKeyValue) - Searches photo database with custom search options.    
 
