@@ -1,6 +1,5 @@
 #iOSLib
 
-***
 
 _static string_ **TempFolder** - Folder to copy Photos.sqlite temporarily during operations with the database. Default value is %AppData%\iOSLib.
 
