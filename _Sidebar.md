@@ -14,5 +14,5 @@
 * Variables
 * Functions
   
-**Album** 
+[**Album**](https://github.com/geiszla/iOSLib/wiki/Album) 
 * Variables
