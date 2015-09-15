@@ -19,8 +19,8 @@ _List\<Photo>_ **PhotoList** - List of photos
 
 _void_ **RefreshDatabase**() - Refreshes photo database  
 _bool_ **Exists**(_Photo_ photo) - Checks for Photo object in the photo list  
-_void_ **SavePhotos**(_List<Photo>_ photoList, _string_ savePath) - Save multiple photos to disk  
-_void_ **RemovePhotos**(_List<Photo>_ photoList) - Remove multiple photos from the device (permanent) 
+_void_ **SavePhotos**(_List\<Photo>_ photoList, _string_ savePath) - Save multiple photos to disk  
+_void_ **RemovePhotos**(_List\<Photo>_ photoList) - Remove multiple photos from the device (permanent) 
 _string_ **CustomDatabaseSearch**(_string_ tableName, _string_ columnName, _string_ primaryKeyName, _string_ primaryKeyValue) - Searches photo database for attribute
 
 ## Photo
