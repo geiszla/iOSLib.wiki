@@ -1,5 +1,5 @@
 ## Constructor
-**iDevice**(_string_ udid) - Creates an iDevice instance. This is included in iOSLib.GetDevices(), so you don't have to use it normally.
+**iDevice**(_string_ udid) - Creates an iDevice instance. This is included in iOSLib.GetDevices(), so **you don't have to use it normally**.
 
 Example:  
 ```c#
