@@ -9,7 +9,7 @@ devices[0].GetPhotos();
 
 DateTime lastYear = DateTime.Now.AddYears(-1);
 List<Photo> removeList = devices[0].Photos.PhotoList
-    .Where(x => x.CreationDate < lastYear).ToLost();
+    .Where(x => x.CreationTime < lastYear).ToList();
 devices[0].Photos.RemovePhotos(removeList);
 
 devices[0].Disconnect();
@@ -25,7 +25,7 @@ devices[0].Connect();
 devices[0].GetPhotos();
 
 List<Photo> saveList = devices[0].Photos.PhotoList
-    .Where(x => x.Album.Name == "Instagram").ToList();
+    .Where(x => x.AlbumList.Any(y => y.Name == "Instagram")).ToList();
 devices[0].Photos.SavePhotos(saveList, @"C:\Users\user\Desktop\Saved\");
 
 devices[0].Disconnect();
@@ -39,15 +39,12 @@ List<iDevice> devices = iOSLib.GetDevices();
 devices[0].Connect();
 devices[0].GetPhotos();
 
-List<Photo> photoList = devices[0].Photos.PhotoList
-    .GroupBy(x => x.Album);
-foreach(List<Photo> photosByAlbum in photoList)
+var groupedPhotoList = devices[0].Photos.PhotoList.GroupBy(x => x.AlbumList[0].Name);
+foreach (var photosByAlbum in groupedPhotoList)
 {
-    devices[0].Photos.SavePhotos(photosByAlbum,
-        @"C:\Users\user\Desktop\Saved\" + photosByAlbum[0].Album.Name);
+    devices[0].Photos.SavePhotos(photosByAlbum.ToList(),
+    @"C:\Users\user\Desktop\Saved\" + photosByAlbum.Key);
 }
-
-devices[0].Photos.RemovePhotos(removeList);
 
 devices[0].Disconnect();
 ```
