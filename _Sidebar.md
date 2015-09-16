@@ -16,3 +16,5 @@
   
 [**Album**](https://github.com/geiszla/iOSLib/wiki/Album) 
 * Variables
+
+[**Examples**](https://github.com/geiszla/iOSLib/wiki/Examples)
