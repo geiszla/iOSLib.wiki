@@ -32,7 +32,7 @@ devices[0].Photos.PhotoList.Where(x => x.Name == "IMG_1833").FirstOrDefault().Re
 ```
 <br />
 
-_string_ **GetProperty**(_string_ propertyName) - Gets photo properties from Photos.sqlite from "ZGENERICASSET" and "ZADDITIONALASSETATTRIBUTES" tables (for search in other tables see [Photos.CustomDatabaseSearch()](https://github.com/geiszla/iOSLib/wiki/Photos)).
+_string_ **GetProperty**(_string_ propertyName) - Gets photo properties from Photos.sqlite from "ZGENERICASSET" and "ZADDITIONALASSETATTRIBUTES" tables (for search in other tables see [Photos.CustomDatabaseSearch()](https://github.com/geiszla/iOSLib/wiki/Photos#functions)).
 
 Example:  
 ```c#   
