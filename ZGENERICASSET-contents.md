@@ -1,0 +1,90 @@
+```
+ZAVALANCHEPICKTYPE (2, 20)
+ZCLOUDDOWNLOADREQUESTS (1, 0)
+	1: Requested
+	0: Not requested
+DHASCOMMENT (NULL)
+ZCLOUDHASCOMMENTSCONVERSATION (NULL)
+ZCLOUDHASUNSEENCOMMENTS (NULL)
+ZCLOUDISDELETABLE (NULL, 1)
+ZCLOUDISMYASSET (NULL, 1)
+ZCLOUDLOCALSTATE (0, 1)
+	0: Remote
+	1: Local
+ZCLOUDPLACEHOLDERKIND (0, 5, 7)
+	0, 5: Dunno
+	7: Seems like a default row in table (IMG_0001.JPG, but no such file on device) (only 1 row)
+ZCLOUDSERVERSTATE (0)
+ZCOMPLETE (0, 1)
+ZFAVORITE (0, 1)
+	0: Not favorite
+	1: Favorite
+ZHASADJUSTMENTS (0, 1)
+	0: Not modified
+	1: Modified
+ZHEIGHT (height)
+ZHIDDEN (0)
+ZHIGHDYNAMICRANGETYPE (1-6)
+	1: Low
+	6: High
+ZKIND (0, 1)
+	0: Photo
+	1: Video
+ZKINDSUBTYPE (0, 1, 100, 101)
+	0: Normal
+	1: Panorama
+	100: Default row (IMG_0001.JPG)
+	101: Slo-mo
+	102: Timelapse
+ZORIENTATION (1, 3, 6, 8)
+	1: Horizontal (left)
+	3: Horizontal (right)
+	6: Vertical (up)
+	8: Vertical (down)
+ZSAVEDASSETTYPE (0, 2, 3, 4, 7)
+	0: Saved from other source
+	2: Photo Streams Data
+	3: Made with this device and saved there too
+	4: Default row (IMG_0001.JPG)
+	7: Totally deleted (no data stored in table)(??)
+ZTRASHEDSTATE (0, 1)
+	0: Deleted
+	1: Not deleted
+UNUSED_1724184 (NULL)
+ZVISIBILITYSTATE (0, 1, 2)
+	0: Visible
+	1: Photo Streams Data
+	2: Burst
+ZWIDTH (width)
+ZADDITIONALATTRIBUTES
+ZCLOUDFEEDASSETSENTRY (NULL, 5)
+ZMOMENT (Moment)
+ZSEARCHDATA (NULL)
+Z_FOK_MOMENT
+Z_FOK_CLOUDFEEDASSETSENTRY (NULL, 2048)
+ZADDEDDATE
+ZCLOUDBATCHPUBLISHDATE
+ZCLOUDLASTVIEWEDCOMMENTDATE
+ZCLOUDSERVERPUBLISHDATE
+ZDATECREATED
+ZDURATION (Video duration)
+ZLASTSHAREDDATE
+ZMODIFICATIONDATE 
+ZSORTTOKEN
+ZTRASHEDDATE
+ZAVALANCHEUUID
+CLOUDASSETGUID
+ZCLOUDBATCHID
+ZCLOUDCOLLECTIONGUID
+ZCLOUDOWNERHASHEDPERSONID
+ZDIRECTORY (Directotry of the file)
+ZFILENAME (Name)
+ZUNIFORMTYPEIDENTIFIER (Type string, e.g. "public.jpeg")
+ZUUID
+ZLOCATIONDATA (Blob)
+ZIMAGEURLDATA (Blob)
+ZTHUMBNAILURLDATA (Blob)
+ZWALLPAPEROPTIONSDATA (Blob)
+
+Timestamps are in 'unixepoch' format starting from 2001.01.01.
+```
