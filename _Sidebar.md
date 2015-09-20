@@ -17,7 +17,8 @@
 [**Album**](https://github.com/geiszla/iOSLib/wiki/Album) 
 * Variables
 
-[**Examples**](https://github.com/geiszla/iOSLib/wiki/Examples)    
+[**Examples**](https://github.com/geiszla/iOSLib/wiki/Examples)  
+  
 **Tables (in iOS 8.4)**
 * [ZGENERICASSET](https://github.com/geiszla/iOSLib/wiki/ZGENERICASSET-contents)
 * [ZADDITIONALASSETATTRIBUTES](https://github.com/geiszla/iOSLib/wiki/ZADDITIONALASSETATTRIBUTES-contents)
