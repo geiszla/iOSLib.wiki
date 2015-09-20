@@ -30,7 +30,7 @@ devices[0].Photos.SavePhotos(saveList, @"C:\Users\user\Desktop\Saved\");
 
 devices[0].Disconnect();
 ```
-## Save photos to separate folders by album
+## Save photos to separate folders by creation date
 ```c#
 using System.Collections.Generic;
 using System.Linq;
@@ -39,11 +39,13 @@ List<iDevice> devices = iOSLib.GetDevices();
 devices[0].Connect();
 devices[0].GetPhotos();
 
-var groupedPhotoList = devices[0].Photos.PhotoList.GroupBy(x => x.AlbumList[0].Name);
+string desktopPath = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+var groupedPhotoList = devices[0].Photos.PhotoList.GroupBy(x => x.CreationTime,
+    (key, y) => new { date = key.Date, photos = y.ToList() });
 foreach (var photosByAlbum in groupedPhotoList)
 {
-    devices[0].Photos.SavePhotos(photosByAlbum.ToList(),
-    @"C:\Users\user\Desktop\Saved\" + photosByAlbum.Key);
+    devices[0].Photos.SavePhotos(photosByAlbum.photos,
+        desktopPath + @"\Saved\" + photosByAlbum.date.ToString("d").Replace("/", "_"));
 }
 
 devices[0].Disconnect();
